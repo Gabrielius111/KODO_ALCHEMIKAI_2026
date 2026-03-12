@@ -1,0 +1,750 @@
+ /* ================= VARIABLES (CHANGE COLORS HERE) ================= */
+    :root {
+      --bottom-navbar-bg: #F8F5F3;
+      --hero-bg: #F8F5F3;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      color: #111;
+    }
+
+    /* ================= TOP BLACK BANNER ================= */
+    .top-banner {
+      height: 40px;
+      background: #000;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      font-size: 12px;
+      letter-spacing: 2px;
+    }
+
+    .banner-close {
+      position: absolute;
+      right: 20px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    /* ================= MAIN NAVBAR ================= */
+    .navbar-top {
+  height: 80px;
+  background-color: #F8F5F3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+    .nav-left {
+      position: absolute;
+      left: 40px;
+      display: flex;
+      gap: 30px;
+    }
+
+    .nav-left a {
+      text-decoration: none;
+      color: #111;
+      font-size: 14px;
+      letter-spacing: 2px;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      letter-spacing: 4px;
+    }
+
+    .nav-right {
+      position: absolute;
+      right: 40px;
+      display: flex;
+      gap: 25px;
+    }
+
+    .nav-right i {
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    /* ================= BOTTOM NAVBAR ================= */
+    .navbar-bottom {
+      height: 60px;
+      background-color: var(--bottom-navbar-bg);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      border-bottom: 1px solid #000000;
+    }
+
+    .navbar-bottom a {
+      text-decoration: none;
+      color: #111;
+      font-size: 13px;
+      letter-spacing: 2px;
+      position: relative;
+    }
+
+    .navbar-bottom a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 0;
+      height: 1px;
+      background: #111;
+      transition: width 0.3s ease;
+    }
+
+    .navbar-bottom a:hover::after {
+      width: 100%;
+    }
+
+    /* ================= HERO SECTION ================= */
+    .hero-section {
+      background-color: var(--hero-bg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 80px;
+      gap: 60px;
+    }
+
+    .hero-text {
+      flex: 1;
+    }
+
+    .hero-text h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 40px;
+      font-weight: 500;
+      letter-spacing: 3px;
+      line-height: 1.25;
+      text-transform: uppercase;
+      max-width: 650px;
+    }
+
+    .hero-btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 14px 36px;
+      border: 1px solid #111;
+      text-decoration: none;
+      color: #111;
+      font-size: 13px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      transition: all 0.3s ease;
+    }
+
+    .hero-btn:hover {
+      background: #111;
+      color: #fff;
+    }
+
+    .hero-image {
+      flex: 1;
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+
+
+.three-columns {
+  display: flex;
+  justify-content: center; /* center the columns horizontally */
+  gap: 60px;               /* spacing between columns */
+  padding: 80px 80px;
+  text-align: center;      /* center all text inside columns */
+  background-color: #f9f9f9;
+  flex-wrap: wrap;         /* allows stacking on smaller screens */
+}
+
+.column {
+  flex: 1;
+  min-width: 250px;       /* ensures columns don’t shrink too small */
+}
+
+/* TOP HEADING (FIND / BUY / COLLECT) - SMALLER */
+.column h2 {
+  font-family: 'Playfair Display', serif; /* luxury font like .INTERIOR */
+  font-size: 15px;                         /* smaller size */
+  letter-spacing: 4px;         
+  margin-bottom: 20px;                     /* spacing below heading */
+  color: #111;
+  font-weight: 600;
+}
+
+/* optional underline accent for H2 */
+.column h2::after {
+  content: "";
+  display: block;
+  width: 50px;        /* slightly shorter underline */
+  height: 2px;
+  background: #000000;
+  margin: 8px auto 0 auto; /* centered underline */
+}
+
+/* SUBHEADING */
+.column h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;      /* slightly bigger than before for hierarchy */
+  margin-bottom: 16px;  /* spacing below */
+  color: #111;
+  letter-spacing: 1px;
+}
+
+/* DESCRIPTION */
+.column p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  line-height: 1.8;     /* airy, premium feel */
+  color: #555;
+}
+
+
+
+
+
+
+/* NEW ARRIVALS SECTION */
+.new-arrivals-section {
+  display: flex;
+  gap: 60px;
+  padding: 80px;
+  background-color: #f9f9f9;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+/* LEFT TEXT */
+.new-arrivals-left {
+  flex: 1;
+  min-width: 300px;
+  text-align: left;
+}
+
+.new-arrivals-left h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #111;
+}
+
+.new-arrivals-left p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.view-all-btn {
+  display: inline-block;
+  padding: 12px 36px;
+  border: 1px solid #111;
+  text-decoration: none;
+  color: #111;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+.view-all-btn:hover {
+  background-color: #111;
+  color: #fff;
+}
+
+/* RIGHT GRID */
+.new-arrivals-right {
+  flex: 2;
+  min-width: 400px;
+  overflow: hidden; /* ensures last image cut off */
+}
+
+.product-grid {
+  display: flex;
+  gap: 20px;
+  overflow: hidden;
+  position: relative;
+}
+
+.product-item {
+  flex: 1;
+  min-width: 150px;
+  text-align: left;
+}
+
+.product-item img {
+  width: 100%;
+  height: 80%;
+  display: block;
+  object-fit: cover;
+}
+
+.product-info {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  color: #111;
+}
+
+/* LAST ITEM PARTIALLY CUT OFF */
+.product-item.last-item {
+  margin-right: -5%; /* cut off 25% */
+}
+
+
+
+
+
+
+
+
+/* SHOP BY CATEGORY SECTION */
+.shop-by-category {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 80px;
+  background-color: #F8F5F3;
+  flex-wrap: wrap; /* stack on smaller screens */
+}
+
+/* SIDE IMAGES */
+.side-image {
+  flex: 1;
+  min-width: 150px;
+}
+
+.side-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+/* CATEGORY TEXTS */
+.category-texts {
+  flex: 2;               /* bigger than side images */
+  min-width: 300px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* SMALL TEXTS */
+.category-texts .small-text {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #000000;
+  text-transform: uppercase;
+}
+
+/* CATEGORY HEADINGS */
+.category-texts h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  letter-spacing: 2px;
+  font-weight: 500;
+  color: #A89C93;
+  margin: 0;
+}
+
+.category-texts h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  letter-spacing: 2px;
+  font-weight: 500;
+  color: #111;
+  margin: 0;
+}
+
+
+
+
+
+
+
+.custom-grid-section {
+  padding: 40px;
+  background-color: #f9f9f9;
+  display: flex;
+  justify-content: center;
+}
+
+/* FULL GRID */
+.parent {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  grid-template-rows: repeat(6, 1fr);
+  width: 100%;
+  max-width: 1200px;  /* adjust for your layout */
+  height: 600px;      /* total grid height */
+  gap: 5px;           /* small gap between grid items */
+  position: relative;
+}
+
+/* GRID AREAS */
+.div1 { grid-area: 1 / 1 / 4 / 7; }
+.div2 { grid-area: 1 / 7 / 3 / 10; }
+.div3 { grid-area: 3 / 7 / 7 / 10; }
+.div4 { grid-area: 4 / 1 / 7 / 4; }
+.div5 { 
+  grid-area: 4 / 4 / 7 / 7; 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  z-index: 2;
+  pointer-events: none; /* ensures text is above images without blocking hover */
+}
+
+/* MAKE IMAGES FILL THEIR GRID AREA */
+/* MAKE IMAGES FILL THEIR GRID AREA WITH ROUNDED CORNERS */
+.parent div img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 15px; /* rounded corners, adjust as needed */
+}
+
+/* TEXT IN CENTER */
+.div5 h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 15px;
+}
+
+.div5 .explore-btn {
+  display: inline-block;
+  padding: 12px 36px;
+  text-decoration: none;
+  color: #111;
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+.div5 .explore-btn:hover {
+  background-color: #111;
+  color: #fff;
+}
+
+
+
+
+
+
+
+
+
+/* FOOTER BELOW SECTION */
+.footer-below-images {
+  padding: 60px 40px;
+  background-color: #111; /* black background */
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+  flex-wrap: wrap; /* stack on small screens */
+}
+
+/* LEFT COLUMN: SUBSCRIBE */
+.footer-left {
+  flex: 1;
+  min-width: 280px;
+  padding: 20px;
+  border: 1px solid #523825; /* white border */
+}
+
+.footer-left h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #D0C2B0;
+}
+
+.subscribe-form {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.subscribe-form input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #523825; /* white border */
+  background-color: #523825;
+  color: #523825;
+  font-size: 14px;
+  font-family: 'Montserrat', sans-serif;
+  outline: none;
+}
+
+.subscribe-form input::placeholder {
+  color: #D0C2B0;
+}
+
+.subscribe-form button {
+  padding: 10px 20px;
+  border: 1px solid #523825;
+  background:#523825;
+  color: #111;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+
+.consent-text {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  color: #D0C2B0;
+  line-height: 1.4;
+}
+
+/* RIGHT COLUMN: 4 SUB-COLUMNS OF TEXT ONLY */
+.footer-right {
+  flex: 2;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  min-width: 600px;
+  flex-wrap: wrap;
+}
+
+.sub-column {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px;
+  flex: 1;
+  min-width: 150px;
+  background-color: #111;
+}
+
+.sub-column div {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  color: #D0C2B0;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.sub-column div:hover {
+  color: #D0C2B0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* FOOTER EXTRA SECTION */
+.footer-extra {
+  padding: 40px;
+  background-color: #111; /* black background */
+  display: flex;
+  justify-content: center;
+}
+
+.footer-extra-container {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1200px;
+  width: 100%;
+  gap: 20px;
+  flex-wrap: wrap; /* responsive stacking */
+}
+
+/* EXTRA COLUMN COMMON */
+.extra-col {
+  border: 1px solid #523825; /* updated color */
+  padding: 20px;
+  background-color: #111;
+  color: #D0C2B0; /* text color updated */
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* COLUMN 1: Social + Country */
+.social-country {
+  flex: 1;
+  min-width: 200px;
+}
+
+/* Social links with borders */
+.social-links {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.social-links div {
+  border: 1px solid #523825; /* border color updated */
+  padding: 5px 10px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+  color: #D0C2B0;
+}
+
+.social-links div:hover {
+  color: #D0C2B0;
+  border-color: #D0C2B0;
+}
+
+/* Country selector with flag on the left */
+.country-select {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+  gap: 8px;
+}
+
+.country-select .country-flag {
+  width: 24px;
+  height: 16px;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+/* COLUMN 2: Image (slightly bigger) */
+.image-col {
+  flex: 1;
+  min-width: 220px;  /* slightly larger than before */
+  max-width: 350px;  /* controls maximum width */
+}
+
+.image-col img {
+  width: 100%;
+  height: auto;       /* scales proportionally */
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+
+
+
+
+
+
+/* CONSENT WITH CHECKBOX AND TEXT */
+.consent-container {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  color: #D0C2B0; /* beige text */
+  line-height: 1.4;
+  margin-top: 5px;
+}
+
+.consent-container label {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.consent-checkbox {
+  width: 16px;
+  height: 16px;
+  border: 1px solid #D0C2B0; /* beige border */
+  background-color: #111;      /* black background */
+  accent-color: #D0C2B0;       /* check mark color */
+  flex-shrink: 0;
+  margin-top: 2px;             /* align with text top */
+  cursor: pointer;
+}
+
+.consent-text {
+  display: inline-block;
+  color: #D0C2B0;
+}
+
+
+
+
+
+
+/* BOTTOM NAVBAR */
+.bottom-navbar {
+  background-color: #111; /* matches footer background */
+  padding: 15px 40px;
+  border-top: 1px solid #523825; /* beige border top */
+}
+
+.bottom-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1400px;
+  margin: 0 auto;
+  flex-wrap: wrap; /* responsive stacking */
+}
+
+.bottom-navbar .left-text,
+.bottom-navbar .right-text {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  color: #D0C2B0; /* beige text */
+}
+
+.bottom-navbar .right-text a {
+  color: #D0C2B0;
+  text-decoration: none;
+  margin: 0 5px;
+  transition: 0.2s;
+}
+
+.bottom-navbar .right-text a:hover {
+  color: #523825;
+}
